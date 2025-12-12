@@ -139,7 +139,7 @@ export class BookId {
 new BookId('9784167158057') = new BookId('9784167158057')
 
 // valueプロパティはprivate readonlyで定義されているため、一度設定された後は変更できません。
-new BookId('9784167158057').value = '9784167158057' // エラー
+new BookId('9784167158057')._value = '9784167158057' // エラー
 ```
 
 ### 値同士が等しいか比較できる
